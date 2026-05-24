@@ -1,0 +1,127 @@
+/* reset.scss
+   A modern CSS reset for consistent styling across browsers.
+   Adapted from principles of Meyer Reset, Normalize.css, and modern best practices.
+*/
+
+// Box sizing border-box for all elements, including pseudo-elements
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+// Remove default list styles (bullets/numbers)
+ul,
+ol {
+  list-style: none;
+}
+
+// Remove default link underlines and inherit colors
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+// Make images and media elements responsive by default
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+// Reset button styles to allow custom styling
+button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+}
+
+// Reset input, textarea, select default styles (keep native behavior but make inheritable)
+input,
+textarea,
+select {
+  font: inherit;
+  letter-spacing: inherit;
+  word-spacing: inherit;
+  color: inherit;
+}
+
+// Remove default fieldset border and padding
+fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+// Prevent textarea from being resized in a way that breaks layout
+textarea {
+  resize: vertical;
+}
+
+// Set default body styles for better readability
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+// Remove default heading font weights and set to inherit (optional, often overridden)
+h1, h2, h3, h4, h5, h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+// Reset table border spacing and appearance
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+// Ensure consistent quotes behavior for q and blockquote
+q {
+  quotes: none;
+}
+
+q::before,
+q::after {
+  content: '';
+}
+
+// Make hr elements have consistent sizing
+hr {
+  border: none;
+  border-top: 1px solid currentColor;
+  opacity: 0.25;
+}
+
+// Remove default fieldset and legend oddities in some browsers
+legend {
+  display: table;
+  float: left;
+  padding: 0;
+}
+
+// Ensure that elements that are hidden with hidden attribute are truly hidden
+[hidden] {
+  display: none !important;
+}
+
+// Optional: Remove default outline on focus but re-add a custom one (accessibility)
+// Uncomment if you want to provide a custom focus style.
+// :focus {
+//   outline: none;
+// }
+// :focus-visible {
+//   outline: 2px solid currentColor;
+//   outline-offset: 2px;
+// }
